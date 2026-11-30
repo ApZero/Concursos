@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T17:19:06.274Z",
+  "updatedAt": "2026-11-30T21:48:42.153Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 153,
+  "count": 143,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -142,166 +142,6 @@
       "prize": "",
       "conditions": "",
       "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42272-x-concurso-de-microrrelatos-sobre-derechos-humanos-de-amnistia-internacional-extremadura",
-      "title": "X CONCURSO DE MICRORRELATOS SOBRE DERECHOS HUMANOS DE AMNISTÍA INTERNACIONAL EXTREMADURA",
-      "country": "España",
-      "deadline": "2026-11-29",
-      "category": "Microrrelato",
-      "prize": "obra de un artista extremeño",
-      "conditions": "mayores 16 años residentes en España",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/41625-vii-certamen-de-microrrelatos-de-voluntariado-en-cuidados-paliativos",
-      "title": "VII CERTAMEN DE MICRORRELATOS DE VOLUNTARIADO EN CUIDADOS PALIATIVOS",
-      "country": "España",
-      "deadline": "2026-11-30",
-      "category": "Microrrelato",
-      "prize": "lote de libros por valor de 100 euros",
-      "conditions": "mayores 18 años",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42216-lxxxvi-premio-alejandro-perez-lugin-2026-de-periodismo",
-      "title": "LXXXVI PREMIO “ALEJANDRO PÉREZ LUGÍN 2026” DE PERIODISMO",
-      "country": "España",
-      "deadline": "2026-11-30",
-      "category": "Periodismo",
-      "prize": "3.000 euros",
-      "conditions": "sin restricciones",
-      "acceptsEmail": false
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/41915-ii-premio-literario-jorge-magico-gonzalez",
-      "title": "II PREMIO LITERARIO JORGE \"MÁGICO\" GONZÁLEZ",
-      "country": "México",
-      "deadline": "2026-11-30",
-      "category": "Poesía",
-      "prize": "Edición y 50 ejemplares para el autor",
-      "conditions": "mayores de edad",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42127-premio-azorin-de-novela-2027",
-      "title": "PREMIO AZORÍN DE NOVELA 2027",
-      "country": "España",
-      "deadline": "2026-11-30",
-      "category": "Novela",
-      "prize": "45.000 euros y publicación",
-      "conditions": "mayores de edad",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42121-xxxiii-premio-internacional-de-periodismo-gastronomico-alvaro-cunqueiro",
-      "title": "XXXIII PREMIO INTERNACIONAL DE PERIODISMO GASTRONÓMICO \"ALVARO CUNQUEIRO\"",
-      "country": "España",
-      "deadline": "2026-11-30",
-      "category": "Periodismo",
-      "prize": "4.000 euros",
-      "conditions": "Trabajo periodístico o academico",
-      "acceptsEmail": false
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/41987-xxxiv-certamen-de-novela-corta-jose-luis-castillo-puche",
-      "title": "XXXIV CERTAMEN DE NOVELA CORTA 'JOSÉ LUIS CASTILLO-PUCHE'",
-      "country": "España",
-      "deadline": "2026-11-30",
-      "category": "Novela",
-      "prize": "3.000 euros",
-      "conditions": "sin restricciones",
-      "acceptsEmail": false
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42014-51-premio-el-ciervo-enrique-ferran-de-articulos-periodisticos",
-      "title": "51º PREMIO EL CIERVO-ENRIQUE FERRÁN DE ARTÍCULOS PERIODÍSTICOS",
-      "country": "España",
-      "deadline": "2026-11-30",
-      "category": "Artículo",
-      "prize": "500 euros y publicación",
-      "conditions": "sin restricciones",
-      "acceptsEmail": false
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42015-7-premio-de-poesia-lorenzo-gomis",
-      "title": "7º PREMIO DE POESÍA LORENZO GOMIS",
-      "country": "España",
-      "deadline": "2026-11-30",
-      "category": "Poesía",
-      "prize": "500 euros y publicación",
-      "conditions": "sin restricciones",
-      "acceptsEmail": false
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42248-xviii-certamen-nacional-de-poesia-carmen-arias",
-      "title": "XVIII CERTAMEN NACIONAL DE POESÍA \"CARMEN ARIAS\"",
-      "country": "España",
-      "deadline": "2026-11-30",
-      "category": "Poesía",
-      "prize": "1.500 euros",
-      "conditions": "residentes en España",
-      "acceptsEmail": false
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42066-certamenes-2026-del-ateneo-literario-de-artes-y-de-ciencias-de-puerto-real-v-concurso-de-sonetos-hernan-de-usero-vii-premio-de-poesia-rosa-butler-x-edicion-del-premio-de-novela-isaac-asimov-2026",
-      "title": "CERTÁMENES 2026 DEL ATENEO LITERARIO DE ARTES Y DE CIENCIAS DE PUERTO REAL - VI CONCURSO DE SONETOS \"HERNÁN DE USERO\" - VII PREMIO DE POESÍA “ROSA BUTLER” - X EDICIÓN DEL PREMIO DE NOVELA ISAAC ASIMOV 2026",
-      "country": "España",
-      "deadline": "2026-11-30",
-      "category": "Poesía y Novela",
-      "prize": "Placa acreditativa, diploma, publicación",
-      "conditions": "mayores de edad",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42279-vi-premio-platta-de-teatro-breve",
-      "title": "VI PREMIO PLATTA DE TEATRO BREVE",
-      "country": "España",
-      "deadline": "",
-      "category": "",
-      "prize": "",
-      "conditions": "",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42175-xxi-certamen-literario-manuel-oreste-rodiguez",
-      "title": "XXI CERTAMEN LITERARIO \"MANUEL ORESTE RODÍGUEZ\"",
-      "country": "España",
-      "deadline": "2026-11-30",
-      "category": "Narrativa y Poesía",
-      "prize": "1.000 euros",
-      "conditions": "sin restricciones",
-      "acceptsEmail": false
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42186-xx-edicion-del-certamen-literario-de-la-vina-y-el-vino",
-      "title": "XX EDICIÓN DEL CERTAMEN LITERARIO «DE LA VIÑA Y EL VINO»",
-      "country": "España",
-      "deadline": "2026-11-30",
-      "category": "Poesía y Narrativa",
-      "prize": "1.200 euros y lote de vino",
-      "conditions": "mayores 18 años",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42240-viii-premio-internacional-de-poesia-juan-rejano-puente-genil-2026",
-      "title": "VIII PREMIO INTERNACIONAL DE POESÍA JUAN REJANO - PUENTE GENIL 2026",
-      "country": "España",
-      "deadline": "2026-11-30",
-      "category": "Poesía",
-      "prize": "3.000 euros, publicación y 25 ejemplares para el autor",
-      "conditions": "mayores 18 años",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42273-concurso-de-relatos-de-mujeres-2026",
-      "title": "CONCURSO DE RELATOS DE MUJERES 2026",
-      "country": "España",
-      "deadline": "2026-11-30",
-      "category": "Relato",
-      "prize": "2.000 euros",
-      "conditions": "mujeres mayores de edad",
-      "acceptsEmail": false
     },
     {
       "url": "https://www.escritores.org/recursos-para-escritores/42209-i-certamen-de-poesia-joven-abindarraez-villa-de-cartama",
@@ -784,6 +624,26 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42330-vi-premio-periodismo-mundo-rural",
+      "title": "VI PREMIO PERIODISMO ‘MUNDO RURAL’",
+      "country": "España",
+      "deadline": "2026-12-31",
+      "category": "Periodismo",
+      "prize": "5.000 euros",
+      "conditions": "personas vinculadas con el mundo del periodismo con trabajos publicados en medios de comunicación desde el 1 de octubre de 2025 hasta el 31 de diciembre de 2026",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42332-4-premio-internacional-de-poesia-juegos-florales-gabriela-mistral-de-vicuna",
+      "title": "4° PREMIO INTERNACIONAL DE POESÍA \"JUEGOS FLORALES\" GABRIELA MISTRAL DE VICUÑA",
+      "country": "Chile",
+      "deadline": "",
+      "category": "",
+      "prize": "",
+      "conditions": "",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42217-concurso-literario-nacional-benigno-vazquez-los-arabos-2027",
       "title": "CONCURSO LITERARIO NACIONAL BENIGNO VÁZQUEZ - LOS ARABOS 2027",
       "country": "Cuba",
@@ -894,6 +754,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42331-premio-de-la-ciudad-de-holguin-en-critica-artistica-y-literaria-2027",
+      "title": "PREMIO DE LA CIUDAD DE HOLGUÍN EN CRÍTICA ARTÍSTICA Y LITERARIA 2027",
+      "country": "España",
+      "deadline": "2027-01-12",
+      "category": "Crítica",
+      "prize": "Reproducción del Cemí Baibrama, diploma acreditativo y $6000 MN",
+      "conditions": "cubanos residentes en las provincias de Las Tunas, Granma, Santiago de Cuba, Guantánamo y Holguín",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42224-8o-certamen-literario-papallones-liles",
       "title": "8o CERTAMEN LITERARIO PAPALLONES LILES",
       "country": "España",
@@ -961,6 +831,16 @@
       "category": "Relato breve",
       "prize": "500 euros, edición y 15 ejemplares para el autor",
       "conditions": "mayores 16 años",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42327-iii-certamen-de-relato-corto-enrejarios",
+      "title": "III CERTAMEN DE RELATO CORTO ENREJARIOS",
+      "country": "España",
+      "deadline": "2027-01-17",
+      "category": "Relato corto",
+      "prize": "250€ + alojamiento para dos personas en apartamento rural",
+      "conditions": "mayores 18 años",
       "acceptsEmail": true
     },
     {
@@ -1154,16 +1034,6 @@
       "acceptsEmail": false
     },
     {
-      "url": "https://www.escritores.org/recursos-para-escritores/42327-iii-certamen-de-relato-corto-enrejarios",
-      "title": "III CERTAMEN DE RELATO CORTO ENREJARIOS",
-      "country": "España",
-      "deadline": "2027-01-31",
-      "category": "Relato corto",
-      "prize": "250€ + alojamiento para dos personas en apartamento rural",
-      "conditions": "mayores 18 años",
-      "acceptsEmail": true
-    },
-    {
       "url": "https://www.escritores.org/recursos-para-escritores/42021-xviii-concurso-de-ciencia-ficcion-y-fantasia-oscar-hurtado-2027",
       "title": "XVIII CONCURSO DE CIENCIA FICCIÓN Y FANTASÍA OSCAR HURTADO 2027",
       "country": "Cuba",
@@ -1181,6 +1051,16 @@
       "category": "Poesía",
       "prize": "200 euros y diploma",
       "conditions": "mayores de edad",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42328-v-certamen-internacional-literario-de-relatos-cortos-vaqueiros",
+      "title": "V CERTAMEN INTERNACIONAL LITERARIO DE RELATOS CORTOS \"VAQUEIROS\"",
+      "country": "España",
+      "deadline": "2027-02-15",
+      "category": "Relato corto",
+      "prize": "2.000,00 €, diploma y una escultura",
+      "conditions": "sin restricciones",
       "acceptsEmail": true
     },
     {
@@ -1464,6 +1344,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42329-iv-premio-de-novela-taninos-asesinos",
+      "title": "IV PREMIO DE NOVELA TANINOS ASESINOS",
+      "country": "España",
+      "deadline": "",
+      "category": "",
+      "prize": "",
+      "conditions": "",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42195-iii-edicion-del-premio-de-novela-corta-de-ciencia-ficcion-y-fantasia-pedro-carbonell-castiller",
       "title": "III EDICIÓN DEL PREMIO DE NOVELA CORTA DE CIENCIA FICCIÓN Y FANTASÍA - PEDRO CARBONELL CASTILLER",
       "country": "España",
@@ -1471,6 +1361,16 @@
       "category": "Novela corta",
       "prize": "1.000 euros y publicación",
       "conditions": "mayores 18 años",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42333-xxiii-premio-onuba-de-novela",
+      "title": "XXIII PREMIO ONUBA DE NOVELA",
+      "country": "España",
+      "deadline": "2027-08-31",
+      "category": "Novela",
+      "prize": "Trofeo y publicación",
+      "conditions": "escritores residentes en el territorio nacional",
       "acceptsEmail": true
     },
     {
