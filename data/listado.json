@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T21:48:42.153Z",
+  "updatedAt": "2026-12-02T06:21:25.239Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 143,
+  "count": 146,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -471,6 +471,16 @@
       "category": "",
       "prize": "",
       "conditions": "",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42336-ix-certamen-nacional-de-poesia-feria-del-libro-de-los-palacios-y-villafranca",
+      "title": "IX CERTAMEN NACIONAL DE POESÍA FERIA DEL LIBRO DE LOS PALACIOS Y VILLAFRANCA",
+      "country": "España",
+      "deadline": "2027-12-27",
+      "category": "Poesía",
+      "prize": "1.000 euros",
+      "conditions": "personas nacidas o residentes en España",
       "acceptsEmail": true
     },
     {
@@ -1134,6 +1144,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42334-premio-l-h-confidencial-premio-de-novela-negra-ano-2027",
+      "title": "PREMIO L’H CONFIDENCIAL, PREMIO DE NOVELA NEGRA AÑO 2027",
+      "country": "España",
+      "deadline": "2027-02-28",
+      "category": "Novela negra",
+      "prize": "12.000 euros y publicación",
+      "conditions": "residentes en España",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42308-xxix-concurso-de-relato-corto-elena-soriano",
       "title": "XXIX CONCURSO DE RELATO CORTO ELENA SORIANO",
       "country": "España",
@@ -1281,6 +1301,16 @@
       "category": "Novela corta",
       "prize": "Publicación. El ganador recibirá 28 ejemplares de la obra publicada. Diploma. Pernoctará en un hotel con encanto y asistirá a una ruta turística guiada por el entramado misterioso de la ciudad de Toledo",
       "conditions": "mayores de 18 años, españoles o residentes en España",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42335-xviii-edicion-del-concurso-de-relatos-para-contar-en-tres-minutos-luis-del-val",
+      "title": "XVIII EDICIÓN DEL CONCURSO DE RELATOS PARA CONTAR EN TRES MINUTOS \"LUIS DEL VAL\"",
+      "country": "España",
+      "deadline": "2027-04-23",
+      "category": "Relato",
+      "prize": "800 euros y diploma",
+      "conditions": "mayores de 18 años",
       "acceptsEmail": true
     },
     {
