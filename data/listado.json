@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T06:21:25.239Z",
+  "updatedAt": "2026-12-03T10:50:35.647Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 146,
+  "count": 143,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -141,56 +141,6 @@
       "category": "",
       "prize": "",
       "conditions": "",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42209-i-certamen-de-poesia-joven-abindarraez-villa-de-cartama",
-      "title": "I CERTAMEN DE POESÍA JOVEN ABINDARRÁEZ VILLA DE CÁRTAMA",
-      "country": "España",
-      "deadline": "2026-12-01",
-      "category": "Poesía",
-      "prize": "Publicación, 50 ejemplares para el autor",
-      "conditions": "jóvenes de 18 a 25 años",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42282-i-convocatoria-de-relatos-meri-crismas-nexiok",
-      "title": "I CONVOCATORIA DE RELATOS «MERI CRISMAS» | NEXIOK",
-      "country": "España",
-      "deadline": "2026-12-01",
-      "category": "Relato",
-      "prize": "entrevista individual, adaptación del relato a formato de audio y su publicación en Nexiok junto con la versión escrita",
-      "conditions": "mayores de edad",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42277-residencia-de-escritores-malba-2027",
-      "title": "RESIDENCIA DE ESCRITORES MALBA 2027",
-      "country": "Argentina",
-      "deadline": "",
-      "category": "",
-      "prize": "",
-      "conditions": "",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42223-v-concurso-nacional-de-poesias-y-microrrelatos-del-centro-de-participacion-activa-para-personas-mayores-isla-cristina",
-      "title": "V CONCURSO NACIONAL DE POESÍAS Y MICRORRELATOS DEL CENTRO DE PARTICIPACIÓN ACTIVA PARA PERSONAS MAYORES ISLA CRISTINA",
-      "country": "España",
-      "deadline": "2026-12-01",
-      "category": "Poesía y microrrelato",
-      "prize": "Lote de productos de USISA y un diploma",
-      "conditions": "mayores de 55 años de nacionalidad española",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/41960-i-premio-nacional-de-thriller-documental",
-      "title": "I PREMIO NACIONAL DE THRILLER DOCUMENTAL",
-      "country": "España",
-      "deadline": "2026-12-01",
-      "category": "Thriller Documental",
-      "prize": "Publicación. 350 euros en concepto de adelanto de regalías. Trofeo acreditativo",
-      "conditions": "mayores de edad con residencia en España",
       "acceptsEmail": true
     },
     {
@@ -1261,6 +1211,26 @@
       "category": "",
       "prize": "",
       "conditions": "",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42337-convocatoria-voces-del-mediterraneo-awttar-international",
+      "title": "CONVOCATORIA «VOCES DEL MEDITERRÁNEO» — Awttar International",
+      "country": "Túnez",
+      "deadline": "2027-03-31",
+      "category": "Poesía, relato breve y ensayo breve",
+      "prize": "Publicación",
+      "conditions": "mayores 18 años",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42338-ii-justas-literarias-villa-de-la-orotava",
+      "title": "II JUSTAS LITERARIAS VILLA DE LA OROTAVA",
+      "country": "España",
+      "deadline": "2027-03-31",
+      "category": "Cuento y Poesía",
+      "prize": "400 euros y diploma",
+      "conditions": "sin restricciones",
       "acceptsEmail": true
     },
     {
