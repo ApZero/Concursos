@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T10:50:35.647Z",
+  "updatedAt": "2026-12-04T17:33:25.329Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 143,
+  "count": 152,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -141,16 +141,6 @@
       "category": "",
       "prize": "",
       "conditions": "",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42185-vi-edicion-concurso-cor-ad-cor-de-poesia",
-      "title": "VIª EDICIÓN CONCURSO COR AD COR DE POESÍA",
-      "country": "España",
-      "deadline": "2026-12-03",
-      "category": "Poesía",
-      "prize": "Cena en Navidad con el jurado. Tarjeta individual del Club Renoir que, además de incluir dos entradas gratuitas y una tercera por el cumpleaños, incluye la compra de entradas a precio reducido en todos los Cines Renoir, así como acceso exclusivo a sorteos para preestrenos y regalos de merchandising",
-      "conditions": "estudiantes de cualquier universidad o centro de enseñanza superior dentro del territorio de la Comunidad de Madrid",
       "acceptsEmail": true
     },
     {
@@ -414,6 +404,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42345-v-premio-literario-cazuela-de-maria",
+      "title": "V PREMIO LITERARIO “CAZUELA DE MARÍA”",
+      "country": "España",
+      "deadline": "2027-12-24",
+      "category": "Poesía",
+      "prize": "Trofeo y publicación",
+      "conditions": "mayores de 18 años, residentes en España",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42275-v-premio-de-literatura-diversa-editorial-siete-islas",
       "title": "V PREMIO DE LITERATURA DIVERSA EDITORIAL SIETE ISLAS",
       "country": "España",
@@ -604,6 +604,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42346-premio-atenea-2026-al-mejor-libro-de-poesia",
+      "title": "PREMIO ATENEA 2026 AL MEJOR LIBRO DE POESÍA",
+      "country": "Chile",
+      "deadline": "",
+      "category": "",
+      "prize": "",
+      "conditions": "",
+      "acceptsEmail": false
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42217-concurso-literario-nacional-benigno-vazquez-los-arabos-2027",
       "title": "CONCURSO LITERARIO NACIONAL BENIGNO VÁZQUEZ - LOS ARABOS 2027",
       "country": "Cuba",
@@ -774,6 +784,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42344-convocatoria-el-cochayuyo-tomo-iii-la-ciudad",
+      "title": "CONVOCATORIA EL COCHAYUYO - TOMO III: LA CIUDAD",
+      "country": "Chile",
+      "deadline": "2027-01-15",
+      "category": "Poesía, cuento, ensayo",
+      "prize": "Publicación en revista",
+      "conditions": "sin restricciones",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42309-i-concurso-nacional-de-relatos-infantianos-de-isla-cristina",
       "title": "I CONCURSO NACIONAL DE RELATOS INFANTIANOS DE ISLA CRISTINA",
       "country": "España",
@@ -854,6 +874,36 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42341-xxvi-edicion-del-premio-de-poesia-nicolas-guillen-2027",
+      "title": "XXVI EDICIÓN DEL PREMIO DE POESÍA NICOLÁS GUILLÉN 2027",
+      "country": "Cuba",
+      "deadline": "",
+      "category": "",
+      "prize": "",
+      "conditions": "",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42342-xxvii-edicion-del-premio-alejo-carpentier-de-novela-cuento-y-ensayo-2027",
+      "title": "XXVII EDICIÓN DEL PREMIO ALEJO CARPENTIER DE NOVELA, CUENTO Y ENSAYO 2027",
+      "country": "Cuba",
+      "deadline": "",
+      "category": "",
+      "prize": "",
+      "conditions": "",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42339-concurso-de-guiones-literarios-para-cortometrajes-2027",
+      "title": "CONCURSO DE GUIONES LITERARIOS PARA CORTOMETRAJES 2027",
+      "country": "España",
+      "deadline": "2027-01-25",
+      "category": "Guion",
+      "prize": "500 euros y estatuilla",
+      "conditions": "sin restricciones",
+      "acceptsEmail": false
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42299-xvi-concurso-de-poesia-y-relato-granajoven-2027",
       "title": "XVI CONCURSO DE POESÍA Y RELATO GRANAJOVEN 2027",
       "country": "España",
@@ -891,6 +941,16 @@
       "category": "Cuento",
       "prize": "3.000 euros",
       "conditions": "mayores de edad",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42347-ix-certamen-de-poesia-poeta-abendarrach-2026",
+      "title": "IX CERTAMEN DE POESÍA POETA ABENDARRACH 2026",
+      "country": "España",
+      "deadline": "2027-01-29",
+      "category": "Poesía",
+      "prize": "300 euros",
+      "conditions": "residentes en territorio español mayores de 18 años",
       "acceptsEmail": true
     },
     {
@@ -991,6 +1051,16 @@
       "category": "Narración breve",
       "prize": "3.000 euros. Publicación",
       "conditions": "escritores mayores de edad, naturales o residentes en Logroño o La Rioja",
+      "acceptsEmail": false
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42340-xix-premio-de-poesia-en-castellano-poeta-marcelino-arellano-alabarces",
+      "title": "XIX PREMIO DE POESÍA EN CASTELLANO POETA MARCELINO ARELLANO ALABARCES",
+      "country": "",
+      "deadline": "2027-01-31",
+      "category": "Poesía",
+      "prize": "800 euros y diploma",
+      "conditions": "sin restricciones",
       "acceptsEmail": false
     },
     {
@@ -1164,6 +1234,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42343-i-concurso-literario-de-relato-corto-cosas-viejas-de-la-mar",
+      "title": "I CONCURSO LITERARIO DE RELATO CORTO «COSAS VIEJAS DE LA MAR»",
+      "country": "España",
+      "deadline": "",
+      "category": "",
+      "prize": "",
+      "conditions": "",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42260-vi-certamen-de-novela-corta-pueblo-de-bobadilla",
       "title": "VI CERTAMEN DE NOVELA CORTA “PUEBLO DE BOBADILLA”",
       "country": "España",
@@ -1182,6 +1262,16 @@
       "prize": "500 euros, trofeo y diploma",
       "conditions": "Personas de cualquier nacionalidad mayores de 18 años que residan en España o que dispongan de dirección en España a la que enviarles el premio",
       "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42348-viii-juegos-florales-albacete-siglo-xxi",
+      "title": "VIII JUEGOS FLORALES ALBACETE SIGLO XXI",
+      "country": "España",
+      "deadline": "2027-03-14",
+      "category": "Haiku, Microrrelato, Poesía",
+      "prize": "200 euros y diploma",
+      "conditions": "personas nacidas o residentes en la provincia de Albacete mayores de 16 años",
+      "acceptsEmail": false
     },
     {
       "url": "https://www.escritores.org/recursos-para-escritores/42253-ix-premio-de-poesia-facultad-de-filologia-uned",
