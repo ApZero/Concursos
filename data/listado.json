@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T17:33:50.751Z",
+  "updatedAt": "2026-12-07T22:18:25.557Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 159,
+  "count": 161,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -141,16 +141,6 @@
       "category": "",
       "prize": "",
       "conditions": "",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42239-concurso-la-imagen-escrita",
-      "title": "CONCURSO LA IMAGEN ESCRITA",
-      "country": "España",
-      "deadline": "2026-12-06",
-      "category": "Microrrelato",
-      "prize": "50 euros, un diploma, entradas para el auditorio Pilar Bardem de Rivas y publicación de la obra en la Página ER",
-      "conditions": "sin restricciones",
       "acceptsEmail": true
     },
     {
@@ -764,6 +754,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42359-convocatoria-revista-bimensual-el-vuelo-de-las-aguilas",
+      "title": "CONVOCATORIA REVISTA BIMENSUAL “ EL VUELO DE LAS ÁGUILAS\"",
+      "country": "Uruguay",
+      "deadline": "2027-01-13",
+      "category": "Relato, Ensayo, Poesía",
+      "prize": "Publicación en revista",
+      "conditions": "sin restricciones",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42224-8o-certamen-literario-papallones-liles",
       "title": "8o CERTAMEN LITERARIO PAPALLONES LILES",
       "country": "España",
@@ -1314,6 +1314,16 @@
       "acceptsEmail": false
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42358-convocatoria-revista-dequerusa-numero-01",
+      "title": "CONVOCATORIA REVISTA [DEQUERUSA]. Número #01",
+      "country": "Argentina",
+      "deadline": "2027-03-05",
+      "category": "Narrativa de ficción",
+      "prize": "Publicación",
+      "conditions": "mayores de edad",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42100-certamen-literario-cbjse-sobre-el-centenario-de-la-botadura-del-buque-escuela-juan-sebastian-elcano",
       "title": "CERTAMEN LITERARIO CBJSE SOBRE EL CENTENARIO DE LA BOTADURA DEL BUQUE ESCUELA JUAN SEBASTIÁN ELCANO",
       "country": "España",
@@ -1392,6 +1402,16 @@
       "prize": "30.000 euros",
       "conditions": "mayores de edad",
       "acceptsEmail": false
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42357-iv-concurso-de-microrrelato-de-la-asociacion-de-vecinos-de-aldealbar",
+      "title": "IV CONCURSO DE MICRORRELATO DE LA ASOCIACIÓN DE VECINOS DE ALDEALBAR",
+      "country": "España",
+      "deadline": "2027-03-31",
+      "category": "Microrrelato",
+      "prize": "Noche de alojamiento para dos personas en hotel rural en los alrededores de Aldealbar.Cena con los vecinos del pueblo organizada por la Asociación el sábado 14 de agosto de 2027.Lote de productos típicos de la zona",
+      "conditions": "mayores de 16 años y residentes en España",
+      "acceptsEmail": true
     },
     {
       "url": "https://www.escritores.org/recursos-para-escritores/42315-concurso-internacional-de-poesia-undecimas-endecasilabas-jose-escolano-vergel-2027",
