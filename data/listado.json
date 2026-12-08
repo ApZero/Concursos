@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T22:18:25.557Z",
+  "updatedAt": "2026-12-08T21:01:15.714Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 161,
+  "count": 160,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -141,16 +141,6 @@
       "category": "",
       "prize": "",
       "conditions": "",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42210-premio-clemencia-isaura-de-poesia-2027",
-      "title": "PREMIO CLEMENCIA ISAURA DE POESÍA 2027",
-      "country": "México",
-      "deadline": "2026-12-07",
-      "category": "Poesía",
-      "prize": "Flor Natural y 100.000 pesos M.N.",
-      "conditions": "mayores de edad residentes en la República Mexicana",
       "acceptsEmail": true
     },
     {
