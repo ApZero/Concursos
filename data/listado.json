@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T21:01:15.714Z",
+  "updatedAt": "2026-12-09T23:46:43.708Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 160,
+  "count": 159,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -142,16 +142,6 @@
       "prize": "",
       "conditions": "",
       "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42271-vii-premio-de-novela-historica-escritores-con-la-historia-de-pozuelo-de-alarcon",
-      "title": "VII PREMIO DE NOVELA HISTÓRICA ESCRITORES CON LA HISTORIA DE POZUELO DE ALARCÓN",
-      "country": "España",
-      "deadline": "2026-12-08",
-      "category": "Novela histórica",
-      "prize": "4.000 euros",
-      "conditions": "Autores con un máximo de tres obras publicadas, con una obra en idioma castellano, publicada bajo sello editorial durante el año 2025",
-      "acceptsEmail": false
     },
     {
       "url": "https://www.escritores.org/recursos-para-escritores/42055-primer-concurso-ensayo-gran-mariscal-de-ayacucho",
