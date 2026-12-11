@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:46:43.708Z",
+  "updatedAt": "2026-12-11T02:11:11.191Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
   "count": 159,
   "contests": [
@@ -141,36 +141,6 @@
       "category": "",
       "prize": "",
       "conditions": "",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42055-primer-concurso-ensayo-gran-mariscal-de-ayacucho",
-      "title": "PRIMER CONCURSO ENSAYO GRAN MARISCAL DE AYACUCHO",
-      "country": "Venezuela",
-      "deadline": "2026-12-09",
-      "category": "Ensayo",
-      "prize": "500 euros",
-      "conditions": "Estudiantes de educación media y universitaria residentes en el municipio Ayacucho del Estado Táchira. VENEZUELA",
-      "acceptsEmail": false
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42311-iv-concurso-de-microrrelatos-y-dibujos-el-portal-2026",
-      "title": "IV CONCURSO DE MICRORRELATOS Y DIBUJOS EL PORTAL 2026",
-      "country": "España",
-      "deadline": "2026-12-09",
-      "category": "Microrrelato",
-      "prize": "Cesta de Navidad",
-      "conditions": "personas que residan en Aragón",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/41852-v-concurso-de-relato-breve-sant-boi-negre",
-      "title": "V CONCURSO DE RELATO BREVE SANT BOI NEGRE",
-      "country": "España",
-      "deadline": "2026-12-10",
-      "category": "Relato breve",
-      "prize": "300 euros, lote de libros, diploma",
-      "conditions": "mayores 18 años",
       "acceptsEmail": true
     },
     {
@@ -1104,6 +1074,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42362-convocatoria-revista-digital-enrietina-n-3",
+      "title": "CONVOCATORIA REVISTA DIGITAL “ENRIETINA Nº 3”",
+      "country": "España",
+      "deadline": "2027-01-31",
+      "category": "Poesía",
+      "prize": "Publicación digital",
+      "conditions": "mayores 18 años",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42021-xviii-concurso-de-ciencia-ficcion-y-fantasia-oscar-hurtado-2027",
       "title": "XVIII CONCURSO DE CIENCIA FICCIÓN Y FANTASÍA OSCAR HURTADO 2027",
       "country": "Cuba",
@@ -1121,6 +1101,16 @@
       "category": "Poesía",
       "prize": "200 euros y diploma",
       "conditions": "mayores de edad",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42363-iv-certamen-de-microrrelatos-2026-maribel-lopez-perez-ojeda",
+      "title": "IV CERTAMEN DE MICRORRELATOS 2026 MARIBEL LÓPEZ PÉREZ-OJEDA",
+      "country": "España",
+      "deadline": "2027-02-14",
+      "category": "Microrrelato",
+      "prize": "400 euros",
+      "conditions": "sin restricciones",
       "acceptsEmail": true
     },
     {
@@ -1491,6 +1481,16 @@
       "category": "Cómic, Manga, Ilustración",
       "prize": "600 euros",
       "conditions": "Dibujantes no profesionales residentes en España, de 14 a 35 años",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42361-xv-certamen-internacional-de-poesia-y-relato-corto-maria-eloisa-garcia-lorca",
+      "title": "XV CERTAMEN INTERNACIONAL DE POESÍA Y RELATO CORTO “MARÍA ELOÍSA GARCÍA LORCA\"",
+      "country": "España",
+      "deadline": "2027-06-14",
+      "category": "Poesía y Relato",
+      "prize": "Trofeo y diploma",
+      "conditions": "sin restricciones",
       "acceptsEmail": true
     },
     {
