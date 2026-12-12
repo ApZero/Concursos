@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T02:11:11.191Z",
+  "updatedAt": "2026-12-12T01:59:52.372Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 159,
+  "count": 162,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -1084,6 +1084,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42366-concurso-microrrelatos-2027-revista-aguanaj",
+      "title": "CONCURSO MICRORRELATOS 2027 \"REVISTA AGUANAJ\"",
+      "country": "España",
+      "deadline": "2027-01-31",
+      "category": "Relato",
+      "prize": "300 euros",
+      "conditions": "sin restricciones",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42021-xviii-concurso-de-ciencia-ficcion-y-fantasia-oscar-hurtado-2027",
       "title": "XVIII CONCURSO DE CIENCIA FICCIÓN Y FANTASÍA OSCAR HURTADO 2027",
       "country": "Cuba",
@@ -1152,6 +1162,16 @@
       "prize": "",
       "conditions": "",
       "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42365-certamen-de-narrativa-corta-villa-de-torrecampo-2027",
+      "title": "CERTAMEN DE NARRATIVA CORTA VILLA DE TORRECAMPO 2027",
+      "country": "España",
+      "deadline": "2027-02-18",
+      "category": "Relato",
+      "prize": "3.000 euros",
+      "conditions": "sin restricciones",
+      "acceptsEmail": false
     },
     {
       "url": "https://www.escritores.org/recursos-para-escritores/42251-10-edicion-del-concurso-novela-corta-ramiro-pinilla",
@@ -1261,6 +1281,16 @@
       "category": "Poesía",
       "prize": "200 euros y diploma",
       "conditions": "nacidos y/o residentes en Castilla y León mayores de 18 años",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42364-xii-certamen-de-narrativa-allende-sierra",
+      "title": "XII CERTAMEN DE NARRATIVA ALLENDE SIERRA",
+      "country": "España",
+      "deadline": "2027-02-28",
+      "category": "Relato",
+      "prize": "300 euros",
+      "conditions": "mayores de 16 años que residan en algún municipio de la vertiente madrileña de la Sierra de Guadarrama o que pertenezcan a las asociaciones organizadoras",
       "acceptsEmail": true
     },
     {
