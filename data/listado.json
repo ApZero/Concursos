@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-13T00:44:55.511Z",
+  "updatedAt": "2026-12-14T00:19:52.443Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 162,
+  "count": 159,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -141,36 +141,6 @@
       "category": "",
       "prize": "",
       "conditions": "",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42225-xxxix-certamen-de-relato-corto-biblioteca-publica-municipal-de-pilas",
-      "title": "XXXIX CERTAMEN DE RELATO CORTO \"BIBLIOTECA PÚBLICA MUNICIPAL DE PILAS\"",
-      "country": "España",
-      "deadline": "2026-12-11",
-      "category": "Relato",
-      "prize": "1.000 euros",
-      "conditions": "mayores 18 años",
-      "acceptsEmail": false
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42254-xxxii-certamen-cartas-de-amor-bihotzaren-hitzak-2027",
-      "title": "XXXII CERTAMEN CARTAS DE AMOR “BIHOTZAREN HITZAK 2027\"",
-      "country": "España",
-      "deadline": "2026-12-12",
-      "category": "Cartas de amor",
-      "prize": "550 euros y diploma",
-      "conditions": "mayores 18 años",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42249-xiii-certamen-poetico-margarita-perujo-nebro",
-      "title": "XIII CERTAMEN POÉTICO “MARGARITA PERUJO NEBRO”",
-      "country": "España",
-      "deadline": "2026-12-13",
-      "category": "Poesía",
-      "prize": "300 euros",
-      "conditions": "residentes en Andalucía",
       "acceptsEmail": true
     },
     {
