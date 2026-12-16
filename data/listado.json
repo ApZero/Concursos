@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T05:54:59.202Z",
+  "updatedAt": "2026-12-16T04:00:01.571Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 163,
+  "count": 170,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -534,6 +534,26 @@
       "acceptsEmail": false
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42376-xlvii-certamen-de-cuento-corto-laguna-de-duero-2027",
+      "title": "XLVII CERTAMEN DE CUENTO CORTO LAGUNA DE DUERO 2027",
+      "country": "España",
+      "deadline": "2026-12-31",
+      "category": "Cuento corto",
+      "prize": "2.000 euros y placa",
+      "conditions": "sin restricciones",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42377-lvi-premio-de-poesia-laguna-de-duero-2027",
+      "title": "LVI PREMIO DE POESÍA LAGUNA DE DUERO 2027",
+      "country": "España",
+      "deadline": "2026-12-31",
+      "category": "Poesía",
+      "prize": "2.000 euros y placa",
+      "conditions": "sin restricciones",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42217-concurso-literario-nacional-benigno-vazquez-los-arabos-2027",
       "title": "CONCURSO LITERARIO NACIONAL BENIGNO VÁZQUEZ - LOS ARABOS 2027",
       "country": "Cuba",
@@ -621,6 +641,16 @@
       "category": "",
       "prize": "",
       "conditions": "",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42378-ix-certamen-literario-de-cartas-de-des-amor-mercedes-gallego",
+      "title": "IX CERTAMEN LITERARIO DE CARTAS DE [DES]AMOR “MERCEDES GALLEGO”",
+      "country": "España",
+      "deadline": "2027-01-10",
+      "category": "Carta",
+      "prize": "Cerrtificado y publicación",
+      "conditions": "sin restricciones",
       "acceptsEmail": true
     },
     {
@@ -741,6 +771,16 @@
       "category": "Relato breve",
       "prize": "500 euros, edición y 15 ejemplares para el autor",
       "conditions": "mayores 16 años",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42374-i-concurso-de-microrrelatos-sobre-no-monogamias-14-de-febrero",
+      "title": "I CONCURSO DE MICRORRELATOS SOBRE NO MONOGAMIAS 14 DE FEBRERO",
+      "country": "España",
+      "deadline": "2027-01-17",
+      "category": "Microrrelato",
+      "prize": "Publicación",
+      "conditions": "mayores 18 años",
       "acceptsEmail": true
     },
     {
@@ -1084,6 +1124,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42375-viii-premio-voces-sin-olvido",
+      "title": "VIII PREMIO VOCES SIN OLVIDO",
+      "country": "España",
+      "deadline": "2027-02-05",
+      "category": "poema en verso o en prosa, microrrelato, relato biográfico, autobiográfico, canción, etc.",
+      "prize": "250 euros",
+      "conditions": "mujeres mayores de edad migrantes y refugiadas residentes en España de cualquier nacionalidad, excepto la española",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42021-xviii-concurso-de-ciencia-ficcion-y-fantasia-oscar-hurtado-2027",
       "title": "XVIII CONCURSO DE CIENCIA FICCIÓN Y FANTASÍA OSCAR HURTADO 2027",
       "country": "Cuba",
@@ -1344,6 +1394,16 @@
       "acceptsEmail": false
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42379-ix-concurso-literario-de-relatos-cortos-asociacion-cultural-c-b-torrevelilla-2027",
+      "title": "IX CONCURSO LITERARIO DE RELATOS CORTOS “ASOCIACION CULTURAL C.B. TORREVELILLA” 2027",
+      "country": "España",
+      "deadline": "2027-03-14",
+      "category": "Relato corto",
+      "prize": "400 euros, placa y publicación",
+      "conditions": "mayores 17 años",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42253-ix-premio-de-poesia-facultad-de-filologia-uned",
       "title": "IX PREMIO DE POESÍA “FACULTAD DE FILOLOGÍA. UNED”",
       "country": "España",
@@ -1511,6 +1571,16 @@
       "category": "Ensayo",
       "prize": "3.000 euros",
       "conditions": "mayores 18 años",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42382-xxii-edicion-del-premio-eurostars-hotels-de-narrativa-de-viajes",
+      "title": "XXII EDICIÓN DEL PREMIO EUROSTARS HOTELS DE NARRATIVA DE VIAJES",
+      "country": "España",
+      "deadline": "2027-05-10",
+      "category": "Narrativa de viajes",
+      "prize": "35.000 euros y publicación",
+      "conditions": "relatos de viajes por España o el resto del mundo",
       "acceptsEmail": true
     },
     {
