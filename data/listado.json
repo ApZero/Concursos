@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T04:00:01.571Z",
+  "updatedAt": "2026-12-16T19:13:13.113Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 170,
+  "count": 167,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -137,76 +137,6 @@
       "url": "https://www.escritores.org/recursos-para-escritores/recursos-2/articulos-de-interes",
       "title": "Artículos de interés",
       "country": "",
-      "deadline": "",
-      "category": "",
-      "prize": "",
-      "conditions": "",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42286-xvi-concurso-literario-de-relatos-breves",
-      "title": "XVI CONCURSO LITERARIO DE RELATOS BREVES",
-      "country": "España",
-      "deadline": "2026-12-15",
-      "category": "Relato breve",
-      "prize": "500 euros",
-      "conditions": "sin restricciones",
-      "acceptsEmail": false
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42002-v-certamen-de-relato-y-cuento-literaria-kalean",
-      "title": "V CERTAMEN DE RELATO Y CUENTO LITERARIA KALEAN",
-      "country": "España",
-      "deadline": "2026-12-15",
-      "category": "Cuento, Relato",
-      "prize": "Viaje en globo y publicación",
-      "conditions": "mayores de 18 años, residentes en la Península Ibérica",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42231-iv-concurso-de-haikus-de-l-associacio-cultural-el-cercle",
-      "title": "IV CONCURSO DE HAIKUS DE L'ASSOCIACIÓ CULTURAL EL CERCLE",
-      "country": "España",
-      "deadline": "2026-12-15",
-      "category": "Haiku",
-      "prize": "marco de cristal con la inscripción del haiku ganador, una lámina estilo japones y una pluma estilográfica, con la inscripción de su nombre",
-      "conditions": "mayores de 15 años",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42145-xi-certamen-de-poesia-social-ciudad-de-algeciras-julia-guerra",
-      "title": "XI CERTAMEN DE POESÍA SOCIAL CIUDAD DE ALGECIRAS “JULIA GUERRA”",
-      "country": "España",
-      "deadline": "2026-12-15",
-      "category": "Poesía",
-      "prize": "300 euros y diploma",
-      "conditions": "mayores de 18 años, residentes en España",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42032-viii-concurso-de-relatos-cortos-la-ilustre-fregona-de-zahara-de-los-atunes",
-      "title": "VIII CONCURSO DE RELATOS CORTOS “LA ILUSTRE FREGONA” DE ZAHARA DE LOS ATUNES",
-      "country": "España",
-      "deadline": "2026-12-15",
-      "category": "Relato corto",
-      "prize": "300 euros y placa",
-      "conditions": "sin restricciones",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42033-xiii-concurso-internacional-de-poesia-de-zahara-de-los-atunes-2026",
-      "title": "XIII CONCURSO INTERNACIONAL DE POESÍA DE ZAHARA DE LOS ATUNES 2026",
-      "country": "España",
-      "deadline": "2026-12-15",
-      "category": "Poesía",
-      "prize": "300 euros y placa",
-      "conditions": "mayores 16 años",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42296-premio-provincial-de-narrativa-alcides-greca-2026",
-      "title": "PREMIO PROVINCIAL DE NARRATIVA \"ALCIDES GRECA\" 2026",
-      "country": "Argentina",
       "deadline": "",
       "category": "",
       "prize": "",
@@ -551,6 +481,16 @@
       "category": "Poesía",
       "prize": "2.000 euros y placa",
       "conditions": "sin restricciones",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42386-i-certamen-de-poesia-acuarelas-de-invierno",
+      "title": "I CERTAMEN DE POESÍA ACUARELAS DE INVIERNO",
+      "country": "España",
+      "deadline": "2026-12-31",
+      "category": "Poesía",
+      "prize": "Medalla +Diploma Cofre Vip de Experiencias + Lote de Libros",
+      "conditions": "mayores 18 años residentes en la Comunidad de Madrid",
       "acceptsEmail": true
     },
     {
@@ -1244,6 +1184,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42384-premio-internacional-de-poesia-el-ultimo-jueves-momento-salvador",
+      "title": "PREMIO INTERNACIONAL DE POESÍA EL ÚLTIMO JUEVES \"MOMENTO SALVADOR\"",
+      "country": "España",
+      "deadline": "",
+      "category": "",
+      "prize": "",
+      "conditions": "",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/41848-iv-premio-de-album-ilustrado-de-fantasia-y-ciencia-ficcion-elia-barcelo",
       "title": "IV PREMIO DE ÁLBUM ILUSTRADO DE FANTASIA Y CIENCIA FICCIÓN ELIA BARCELÓ",
       "country": "España",
@@ -1252,6 +1202,16 @@
       "prize": "3.200 euros",
       "conditions": "mayores de edad",
       "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42385-ii-concurso-literario-princesa-daraja",
+      "title": "II CONCURSO LITERARIO PRINCESA DARAJA",
+      "country": "España",
+      "deadline": "2027-02-26",
+      "category": "Relato, Microrrelato y Poesía",
+      "prize": "diploma y 200 euros",
+      "conditions": "alumnos y alumnas de centros de educación públicos y concertados de la Comunidad Autónoma de Andalucía",
+      "acceptsEmail": false
     },
     {
       "url": "https://www.escritores.org/recursos-para-escritores/41992-2n-certamen-anual-de-micro-teatre-vila-de-verdu-2027",
@@ -1421,6 +1381,16 @@
       "category": "Narrativa, Artículo",
       "prize": "Publicación",
       "conditions": "mayores 18 años",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42383-iv-premio-de-novela-philip-marlowe",
+      "title": "IV PREMIO DE NOVELA PHILIP MARLOWE",
+      "country": "España",
+      "deadline": "2027-03-15",
+      "category": "Novela",
+      "prize": "500 euros y publicación",
+      "conditions": "residentes en España",
       "acceptsEmail": true
     },
     {
