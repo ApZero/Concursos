@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T15:29:55.821Z",
+  "updatedAt": "2026-12-18T15:30:03.797Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 170,
+  "count": 174,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -141,16 +141,6 @@
       "category": "",
       "prize": "",
       "conditions": "",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42301-xxiii-certamen-de-relato-breve-gerald-brenan",
-      "title": "XXIII CERTAMEN DE RELATO BREVE \"GERALD BRENAN\"",
-      "country": "España",
-      "deadline": "2026-12-18",
-      "category": "Relato breve",
-      "prize": "3.000 euros, publicación, 50 ejemplares",
-      "conditions": "mayores de edad",
       "acceptsEmail": true
     },
     {
@@ -1084,6 +1074,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42395-premio-de-poesia-antonio-rodenas-2027",
+      "title": "PREMIO DE POESÍA ANTONIO RÓDENAS 2027",
+      "country": "España",
+      "deadline": "2027-02-12",
+      "category": "Poesía",
+      "prize": "6.000 euros, publicación, 25 ejemplares para el autor",
+      "conditions": "mayores de edad",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42021-xviii-concurso-de-ciencia-ficcion-y-fantasia-oscar-hurtado-2027",
       "title": "XVIII CONCURSO DE CIENCIA FICCIÓN Y FANTASÍA OSCAR HURTADO 2027",
       "country": "Cuba",
@@ -1151,6 +1151,16 @@
       "category": "Relato hiperbreve",
       "prize": "500 euros",
       "conditions": "mayores 18 años",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42396-premio-de-novela-fernando-lara-2027",
+      "title": "PREMIO DE NOVELA FERNANDO LARA 2027",
+      "country": "España",
+      "deadline": "2027-02-15",
+      "category": "Novela",
+      "prize": "120.000 euros y publicación",
+      "conditions": "mayores de edad",
       "acceptsEmail": true
     },
     {
@@ -1232,6 +1242,16 @@
       "prize": "diploma y 200 euros",
       "conditions": "alumnos y alumnas de centros de educación públicos y concertados de la Comunidad Autónoma de Andalucía",
       "acceptsEmail": false
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42394-xxvii-premio-paul-beckett-de-poesia",
+      "title": "XXVII PREMIO PAUL BECKETT DE POESÍA",
+      "country": "España",
+      "deadline": "2027-02-26",
+      "category": "Poesía",
+      "prize": "1.000 euros y publicación",
+      "conditions": "sin restricciones",
+      "acceptsEmail": true
     },
     {
       "url": "https://www.escritores.org/recursos-para-escritores/41992-2n-certamen-anual-de-micro-teatre-vila-de-verdu-2027",
@@ -1424,6 +1444,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42397-vi-edicion-del-premio-de-poesia-luz-de-interior",
+      "title": "VI EDICIÓN DEL PREMIO DE POESÍA \"LUZ DE INTERIOR\"",
+      "country": "España",
+      "deadline": "",
+      "category": "",
+      "prize": "",
+      "conditions": "",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42297-concurso-de-novela-kalathos-ediciones",
       "title": "CONCURSO DE NOVELA KÁLATHOS EDICIONES",
       "country": "España",
@@ -1601,6 +1631,16 @@
       "category": "obras narrativas o ensayísticas",
       "prize": "3.000 euros y publicación",
       "conditions": "sin restricciones",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42393-ii-premio-acdp-de-novela-jose-maria-peman",
+      "title": "II PREMIO ACDP DE NOVELA JOSÉ MARÍA PEMÁN",
+      "country": "España",
+      "deadline": "2027-06-30",
+      "category": "Novela",
+      "prize": "50.000 euros y publicación",
+      "conditions": "personas físicas, mayores de edad, menores emancipados o menores con autorización paterna o del tutor, de cualquier nacionalidad",
       "acceptsEmail": true
     },
     {
