@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T15:30:03.797Z",
+  "updatedAt": "2026-12-19T14:48:53.515Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 174,
+  "count": 183,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -824,6 +824,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42398-premio-literario-plataforma-neo-de-literatura-juvenil-2027",
+      "title": "PREMIO LITERARIO PLATAFORMA NEO DE LITERATURA JUVENIL 2027",
+      "country": "España",
+      "deadline": "2027-01-26",
+      "category": "novelas juveniles románticas no ilustradas",
+      "prize": "2.000 euros y publicación",
+      "conditions": "sin restricciones",
+      "acceptsEmail": false
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42284-lii-certamen-literario-maria-agustina",
       "title": "LII CERTAMEN LITERARIO MARÍA AGUSTINA",
       "country": "España",
@@ -871,6 +881,16 @@
       "category": "Poesía",
       "prize": "300 euros",
       "conditions": "residentes en territorio español mayores de 18 años",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42399-vii-becas-finestres-de-ensayo",
+      "title": "VII BECAS FINESTRES DE ENSAYO",
+      "country": "España",
+      "deadline": "2027-01-29",
+      "category": "Beca para la escritura de ensayos y crónicas humanísticas, de divulgación científica, histórica, política, musical, literaria y artística",
+      "prize": "tres becas de 25.000 euros y estancia en la Residencia Literaria Finestres",
+      "conditions": "mayores 18 años",
       "acceptsEmail": true
     },
     {
@@ -1052,6 +1072,26 @@
       "prize": "50 euros y diploma",
       "conditions": "mayores 16 años residentes en España",
       "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42400-xvii-premio-iberoamericano-de-poesia-hermanos-machado",
+      "title": "XVII PREMIO IBEROAMERICANO DE POESÍA HERMANOS MACHADO",
+      "country": "España",
+      "deadline": "2027-01-31",
+      "category": "Poesía",
+      "prize": "4.000 euros y publicación. El ganador o ganadora recibirá 25 ejemplares de dicha edición",
+      "conditions": "mayores de 18 años y nacionales de algún país de la Comunidad Iberoamericana (los 19 países de América Latina de lengua castellana y portuguesa, y los de la península ibérica España, Portugal y Andorra",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42401-xxxi-certamen-de-relatos-breves-8-de-marzo",
+      "title": "XXXI CERTAMEN DE RELATOS BREVES 8 DE MARZO",
+      "country": "España",
+      "deadline": "2027-02-02",
+      "category": "Relato breve",
+      "prize": "1.000 euros",
+      "conditions": "autores/autoras del territorio nacional",
+      "acceptsEmail": false
     },
     {
       "url": "https://www.escritores.org/recursos-para-escritores/42375-viii-premio-voces-sin-olvido",
@@ -1254,6 +1294,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42404-xvi-certamen-de-relatos-pablo-de-olavide",
+      "title": "XVI CERTAMEN DE RELATOS PABLO DE OLAVIDE",
+      "country": "España",
+      "deadline": "2027-02-27",
+      "category": "Relato",
+      "prize": "1.500 euros y placa",
+      "conditions": "sin restricciones",
+      "acceptsEmail": false
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/41992-2n-certamen-anual-de-micro-teatre-vila-de-verdu-2027",
       "title": "2n CERTAMEN ANUAL DE MICRO TEATRE VILA DE VERDÚ 2027",
       "country": "España",
@@ -1281,6 +1331,16 @@
       "category": "Relato corto",
       "prize": "3.000 euros",
       "conditions": "mayores 18 años",
+      "acceptsEmail": false
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42402-vi-premio-internacional-de-album-ilustrado-ciudad-de-fuengirola",
+      "title": "VI PREMIO INTERNACIONAL DE ÁLBUM ILUSTRADO “CIUDAD DE FUENGIROLA”",
+      "country": "España",
+      "deadline": "",
+      "category": "",
+      "prize": "",
+      "conditions": "",
       "acceptsEmail": false
     },
     {
@@ -1354,6 +1414,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42403-xxii-premio-internacional-de-novela-romulo-gallegos",
+      "title": "XXII PREMIO INTERNACIONAL DE NOVELA RÓMULO GALLEGOS",
+      "country": "Venezuela",
+      "deadline": "",
+      "category": "",
+      "prize": "",
+      "conditions": "",
+      "acceptsEmail": false
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42260-vi-certamen-de-novela-corta-pueblo-de-bobadilla",
       "title": "VI CERTAMEN DE NOVELA CORTA “PUEBLO DE BOBADILLA”",
       "country": "España",
@@ -1362,6 +1432,16 @@
       "prize": "publicación de la obra. Dicha publicación constará de una tirada no menor a 500 ejemplares, de los cuales 200 se entregarán al autor ganador del certamen",
       "conditions": "residentes en España",
       "acceptsEmail": false
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42405-iii-premio-puck-de-novela-juvenil",
+      "title": "III PREMIO PUCK DE NOVELA JUVENIL",
+      "country": "España",
+      "deadline": "2027-03-01",
+      "category": "Novela juvenil",
+      "prize": "5.000 euros y publicación",
+      "conditions": "mayores de edad, residentes en España",
+      "acceptsEmail": true
     },
     {
       "url": "https://www.escritores.org/recursos-para-escritores/42358-convocatoria-revista-dequerusa-numero-01",
@@ -1521,6 +1601,16 @@
       "category": "Poesía",
       "prize": "1.100 euros y placa acreditativa",
       "conditions": "mayores de 18 años, españoles o residentes en España",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/XIII%20CONCURSO%20DE%20MICRORRELATO%20'PURORRELATO'%20(Espa%C3%B1a)",
+      "title": "XIII CONCURSO DE MICRORRELATO 'PURORRELATO'",
+      "country": "España",
+      "deadline": "2027-04-16",
+      "category": "Microrrelato",
+      "prize": "750 euros",
+      "conditions": "mayores de 18 años",
       "acceptsEmail": true
     },
     {
