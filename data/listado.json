@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T14:58:30.110Z",
+  "updatedAt": "2026-12-21T18:24:57.918Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 183,
+  "count": 184,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -141,26 +141,6 @@
       "category": "",
       "prize": "",
       "conditions": "",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42204-iii-certamen-de-relatos-cortos-jose-manuel-luque-pita",
-      "title": "III CERTAMEN DE RELATOS CORTOS “JOSÉ MANUEL LUQUE PITA”",
-      "country": "España",
-      "deadline": "2026-12-20",
-      "category": "Relato corto",
-      "prize": "Kit de productos y artículos de la tienda de la Desbandá. • Camiseta oficial. • Camiseta de la XI Marcha",
-      "conditions": "sin restricciones",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42323-beca-de-investigacion-trad-2027",
-      "title": "BECA DE INVESTIGACIÓN TRAD 2027",
-      "country": "España",
-      "deadline": "2026-12-20",
-      "category": "Beca destinada a desarrollar un proyecto de investigación, digitalización y difusión del patrimonio gráfico catalán",
-      "prize": "20.000 euros",
-      "conditions": "Mayores de edad. - Sean residentes en Cataluña y/o, alternativamente, se hayan graduado en una universidad catalana. - Tengan permiso legal para trabajar en España",
       "acceptsEmail": true
     },
     {
@@ -1264,6 +1244,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42409-ix-concurso-anual-de-poesia-lugar-comun",
+      "title": "IX CONCURSO ANUAL DE POESÍA LUGAR COMÚN",
+      "country": "EE.UU.",
+      "deadline": "2027-02-23",
+      "category": "Poesía",
+      "prize": "$1,500 USD. La obra ganadora será traducida al inglés y al italiano y se publicará en dos ediciones bilingües",
+      "conditions": "sin restricciones",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/41848-iv-premio-de-album-ilustrado-de-fantasia-y-ciencia-ficcion-elia-barcelo",
       "title": "IV PREMIO DE ÁLBUM ILUSTRADO DE FANTASIA Y CIENCIA FICCIÓN ELIA BARCELÓ",
       "country": "España",
@@ -1524,6 +1514,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42407-xlvii-certamen-pluma-de-oro-de-cuento-y-poesia",
+      "title": "XLVII CERTAMEN “PLUMA DE ORO” DE CUENTO Y POESÍA",
+      "country": "España",
+      "deadline": "2027-03-19",
+      "category": "Cuento y Poesía",
+      "prize": "800 euros",
+      "conditions": "escritores de nacionalidad española y residentes en el territorio nacional",
+      "acceptsEmail": false
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42397-vi-edicion-del-premio-de-poesia-luz-de-interior",
       "title": "VI EDICIÓN DEL PREMIO DE POESÍA \"LUZ DE INTERIOR\"",
       "country": "España",
@@ -1581,6 +1581,16 @@
       "category": "Microrrelato",
       "prize": "Noche de alojamiento para dos personas en hotel rural en los alrededores de Aldealbar.Cena con los vecinos del pueblo organizada por la Asociación el sábado 14 de agosto de 2027.Lote de productos típicos de la zona",
       "conditions": "mayores de 16 años y residentes en España",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42408-xxxvii-premio-de-poesia-y-iii-premio-para-jovenes-poetas-jaime-gil-de-biedma",
+      "title": "XXXVII PREMIO DE POESÍA Y III PREMIO PARA JÓVENES POETAS \"JAIME GIL DE BIEDMA\"",
+      "country": "España",
+      "deadline": "2027-03-31",
+      "category": "Poesía",
+      "prize": "12.000 euros, publicación, 100 ejemplares para el autor",
+      "conditions": "sin restricciones",
       "acceptsEmail": true
     },
     {
