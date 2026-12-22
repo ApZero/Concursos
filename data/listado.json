@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T18:24:57.918Z",
+  "updatedAt": "2026-12-22T16:19:58.578Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 184,
+  "count": 192,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -549,7 +549,27 @@
       "country": "España",
       "deadline": "2027-01-10",
       "category": "Carta",
-      "prize": "Cerrtificado y publicación",
+      "prize": "Certificado y publicación",
+      "conditions": "sin restricciones",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42410-iii-premio-de-dramaturgia-alfonso-jimenez-romero",
+      "title": "III PREMIO DE DRAMATURGIA ALFONSO JIMÉNEZ ROMERO",
+      "country": "España",
+      "deadline": "2027-01-10",
+      "category": "Dramaturgia",
+      "prize": "1.200 euros y publicación",
+      "conditions": "nacidos o empadronados en la provincia de Sevilla",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42414-xvii-certamen-literario-manuel-perez-yuste",
+      "title": "XVII CERTAMEN LITERARIO “MANUEL PÉREZ YUSTE”",
+      "country": "España",
+      "deadline": "2027-01-10",
+      "category": "Prosa y Poesía",
+      "prize": "150 € y un lote de libros",
       "conditions": "sin restricciones",
       "acceptsEmail": true
     },
@@ -571,6 +591,16 @@
       "category": "Cuento Infantil",
       "prize": "Edición y 24 ejemplares del libro",
       "conditions": "sin restricciones",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42416-iv-concurso-de-poesia-y-microrrelato-doctor-mena",
+      "title": "IV CONCURSO DE POESÍA Y MICRORRELATO DOCTOR MENA",
+      "country": "España",
+      "deadline": "2027-01-11",
+      "category": "Poesía y Microrrelato",
+      "prize": "150 euros + trofeo",
+      "conditions": "mayores de edad residentes en Canarias",
       "acceptsEmail": true
     },
     {
@@ -1244,6 +1274,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42411-certamen-de-relato-breve-historias-de-la-guerra",
+      "title": "CERTAMEN DE RELATO BREVE «HISTORIAS DE LA GUERRA»",
+      "country": "España",
+      "deadline": "2027-02-21",
+      "category": "Relato breve",
+      "prize": "400 euros y lote de libros",
+      "conditions": "mayores de edad",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42409-ix-concurso-anual-de-poesia-lugar-comun",
       "title": "IX CONCURSO ANUAL DE POESÍA LUGAR COMÚN",
       "country": "EE.UU.",
@@ -1454,6 +1494,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42412-vii-premio-internacional-de-poesia-ciudad-de-estepona",
+      "title": "VII PREMIO INTERNACIONAL DE POESÍA “CIUDAD DE ESTEPONA”",
+      "country": "España",
+      "deadline": "2027-03-08",
+      "category": "Poesía",
+      "prize": "9.000 euros y publicación",
+      "conditions": "sin restricciones",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42348-viii-juegos-florales-albacete-siglo-xxi",
       "title": "VIII JUEGOS FLORALES ALBACETE SIGLO XXI",
       "country": "España",
@@ -1484,6 +1534,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42413-xi-premio-de-escritura-breve-de-diario-de-madrid",
+      "title": "XI PREMIO DE ESCRITURA BREVE DE DIARIO DE MADRID",
+      "country": "España",
+      "deadline": "2027-03-15",
+      "category": "narrativa, divulgación u opinión",
+      "prize": "obra de un acreditado artista plástico y publicación",
+      "conditions": "sin restricciones",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42302-ii-concurso-literario-voces-del-insomnio",
       "title": "II CONCURSO LITERARIO VOCES DEL INSOMNIO",
       "country": "España",
@@ -1501,6 +1561,16 @@
       "category": "Novela",
       "prize": "500 euros y publicación",
       "conditions": "residentes en España",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42417-v-certamen-internacional-de-poesia-para-jovenes-magdalena-sanchez-blesa",
+      "title": "V CERTAMEN INTERNACIONAL DE POESÍA PARA JÓVENES «MAGDALENA SÁNCHEZ BLESA»",
+      "country": "España",
+      "deadline": "2027-03-17",
+      "category": "Poesía",
+      "prize": "500 euros",
+      "conditions": "nacidos entre 2005 y 2011",
       "acceptsEmail": true
     },
     {
@@ -1701,6 +1771,16 @@
       "category": "Narrativa de viajes",
       "prize": "35.000 euros y publicación",
       "conditions": "relatos de viajes por España o el resto del mundo",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42415-xiii-certamen-literario-sierra-de-francia",
+      "title": "XIII CERTAMEN LITERARIO SIERRA DE FRANCIA",
+      "country": "España",
+      "deadline": "2027-05-23",
+      "category": "Poesía, Relato y Fotografía",
+      "prize": "250 € y publicación de las obras seleccionadas en cada género",
+      "conditions": "sin restricciones",
       "acceptsEmail": true
     },
     {
