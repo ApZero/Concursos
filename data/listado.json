@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T16:19:58.578Z",
+  "updatedAt": "2026-12-23T16:07:47.887Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 192,
+  "count": 189,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -141,36 +141,6 @@
       "category": "",
       "prize": "",
       "conditions": "",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42243-concurso-literario-del-ayuntamiento-de-lasarte-oria-2026",
-      "title": "CONCURSO LITERARIO DEL AYUNTAMIENTO DE LASARTE-ORIA 2026",
-      "country": "España",
-      "deadline": "2026-12-22",
-      "category": "Poesía y micxrorrelato",
-      "prize": "650 euros y diploma",
-      "conditions": "mayores 16 años residentes en la Unión Europea",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42300-ii-premio-internacional-de-novela-breve-almadia-ventosa-arrufat",
-      "title": "II PREMIO INTERNACIONAL DE NOVELA BREVE ALMADÍA-VENTOSA ARRUFAT",
-      "country": "España",
-      "deadline": "2026-12-22",
-      "category": "Novela breve",
-      "prize": "20.000 euros y publicación",
-      "conditions": "mayores 25 años",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42326-i-certamen-de-comic-ateneo-de-mairena-del-aljarafe-2026",
-      "title": "I CERTAMEN DE CÓMIC «ATENEO DE MAIRENA DEL ALJARAFE» 2026",
-      "country": "España",
-      "deadline": "2026-12-23",
-      "category": "Cómic",
-      "prize": "400 euros",
-      "conditions": "personas de nacionalidad española y residentes en el territorio nacional",
       "acceptsEmail": true
     },
     {
