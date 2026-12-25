@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T16:00:12.242Z",
+  "updatedAt": "2026-12-25T16:07:17.808Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 189,
+  "count": 184,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -142,56 +142,6 @@
       "prize": "",
       "conditions": "",
       "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42345-v-premio-literario-cazuela-de-maria",
-      "title": "V PREMIO LITERARIO “CAZUELA DE MARÍA”",
-      "country": "España",
-      "deadline": "2026-12-24",
-      "category": "Poesía",
-      "prize": "Trofeo y publicación",
-      "conditions": "mayores de 18 años, residentes en España",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42350-premio-nacional-de-diseno-del-libro-2026",
-      "title": "PREMIO NACIONAL DE DISEÑO DEL LIBRO 2026",
-      "country": "Cuba",
-      "deadline": "2026-12-25",
-      "category": "Diseño",
-      "prize": "diploma acreditativo y una remuneración monetaria",
-      "conditions": "diseñadores cubanos vivos, residentes en Cuba. Podrán nominar candidatos al Premio Nacional de Diseño del Libro las casas editoras e instituciones culturales del país",
-      "acceptsEmail": false
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42351-premio-nacional-de-edicion-2026",
-      "title": "PREMIO NACIONAL DE EDICIÓN 2026",
-      "country": "Cuba",
-      "deadline": "2026-12-25",
-      "category": "Edición",
-      "prize": "diploma acreditativo y una remuneración monetaria",
-      "conditions": "editores cubanos vivos, residentes en Cuba. Podrán nominar candidatos al Premio Nacional de Diseño del Libro las casas editoras e instituciones culturales del país",
-      "acceptsEmail": false
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42352-premio-nacional-de-literatura-2026",
-      "title": "PREMIO NACIONAL DE LITERATURA 2026",
-      "country": "Cuba",
-      "deadline": "2026-12-25",
-      "category": "Premio a un escritor por el conjunto de su obra",
-      "prize": "diploma acreditativo y una remuneración monetaria",
-      "conditions": "escritores cubanos vivos residentes en Cuba, así como quienes, sin tener la nacionalidad cubana, residan en el país y formen parte de la Unión de Escritores y Artistas de Cuba (UNEAC",
-      "acceptsEmail": false
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42353-premio-nacional-de-ciencias-sociales-y-humanisticas-2026",
-      "title": "PREMIO NACIONAL DE CIENCIAS SOCIALES Y HUMANÍSTICAS 2026",
-      "country": "Cuba",
-      "deadline": "2026-12-25",
-      "category": "Premio a un investigador por el conjunto de su obra",
-      "prize": "diploma acreditativo y una remuneración monetaria",
-      "conditions": "científicos sociales cubanos vivos que se encuentren domiciliados en el territorio nacional. Podrán nominar candidatos las instituciones científicas, académicas y culturales cubanas que trabajen sistemáticamente en el campo de las ciencias sociales y humanísticas",
-      "acceptsEmail": false
     },
     {
       "url": "https://www.escritores.org/recursos-para-escritores/42275-v-premio-de-literatura-diversa-editorial-siete-islas",
