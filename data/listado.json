@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T16:07:17.808Z",
+  "updatedAt": "2026-12-26T15:25:09.155Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 184,
+  "count": 189,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -1014,6 +1014,26 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42419-premio-literario-casa-de-las-americas-2027-edicion-67",
+      "title": "PREMIO LITERARIO CASA DE LAS AMÉRICAS 2027. EDICIÓN 67",
+      "country": "Cuba",
+      "deadline": "2027-01-31",
+      "category": "Novela y ensayo artístico-literario",
+      "prize": "3.000 dólares o su equivalente en la moneda nacional que corresponda, y la publicación de la obra por la Casa de las Américas",
+      "conditions": "obras inéditas",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42422-premio-literario-roberto-fontanarrosa-al-libro-de-cuentos-2026-27",
+      "title": "PREMIO LITERARIO ROBERTO FONTANARROSA AL LIBRO DE CUENTOS 2026/27",
+      "country": "Argentina",
+      "deadline": "",
+      "category": "",
+      "prize": "",
+      "conditions": "",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42401-xxxi-certamen-de-relatos-breves-8-de-marzo",
       "title": "XXXI CERTAMEN DE RELATOS BREVES 8 DE MARZO",
       "country": "España",
@@ -1041,6 +1061,16 @@
       "category": "Poesía",
       "prize": "1.000 euros y publicación",
       "conditions": "escritores nacidos o residentes en España y Portugal",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42423-lv-premio-amor-de-varadero-2027-carta-de-amor-desde-el-azul-que-atrapa",
+      "title": "LV PREMIO AMOR DE VARADERO , 2027. CARTA DE AMOR DESDE EL AZUL QUE ATRAPA",
+      "country": "Cuba",
+      "deadline": "2027-02-08",
+      "category": "Poesía",
+      "prize": "No se especifica el premio",
+      "conditions": "mayores de 16 años de edad",
       "acceptsEmail": true
     },
     {
@@ -1374,6 +1404,16 @@
       "acceptsEmail": false
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42421-xxv-certamen-de-poesia-huerta-de-san-lorenzo",
+      "title": "XXV CERTAMEN DE POESÍA \"HUERTA DE SAN LORENZO\"",
+      "country": "España",
+      "deadline": "2027-02-28",
+      "category": "Poesía",
+      "prize": "400 euros",
+      "conditions": "sin restricciones",
+      "acceptsEmail": false
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42260-vi-certamen-de-novela-corta-pueblo-de-bobadilla",
       "title": "VI CERTAMEN DE NOVELA CORTA “PUEBLO DE BOBADILLA”",
       "country": "España",
@@ -1581,6 +1621,16 @@
       "category": "Poesía",
       "prize": "12.000 euros, publicación, 100 ejemplares para el autor",
       "conditions": "sin restricciones",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42420-vi-premio-de-novela-jc-por-la-cultura",
+      "title": "VI PREMIO DE NOVELA JC POR LA CULTURA",
+      "country": "España",
+      "deadline": "2027-03-31",
+      "category": "Novela",
+      "prize": "500 euros, diploma, publicación",
+      "conditions": "residentes en España",
       "acceptsEmail": true
     },
     {
