@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26T15:25:09.155Z",
+  "updatedAt": "2026-12-27T15:47:31.210Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 189,
+  "count": 188,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -137,16 +137,6 @@
       "url": "https://www.escritores.org/recursos-para-escritores/recursos-2/articulos-de-interes",
       "title": "Artículos de interés",
       "country": "",
-      "deadline": "",
-      "category": "",
-      "prize": "",
-      "conditions": "",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42275-v-premio-de-literatura-diversa-editorial-siete-islas",
-      "title": "V PREMIO DE LITERATURA DIVERSA EDITORIAL SIETE ISLAS",
-      "country": "España",
       "deadline": "",
       "category": "",
       "prize": "",
