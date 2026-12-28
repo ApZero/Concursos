@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T15:47:31.210Z",
+  "updatedAt": "2026-12-28T19:37:00.098Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 188,
+  "count": 189,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -142,26 +142,6 @@
       "prize": "",
       "conditions": "",
       "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42336-ix-certamen-nacional-de-poesia-feria-del-libro-de-los-palacios-y-villafranca",
-      "title": "IX CERTAMEN NACIONAL DE POESÍA FERIA DEL LIBRO DE LOS PALACIOS Y VILLAFRANCA",
-      "country": "España",
-      "deadline": "2027-12-27",
-      "category": "Poesía",
-      "prize": "1.000 euros",
-      "conditions": "personas nacidas o residentes en España",
-      "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42285-xxv-concurso-de-poesia-tema-la-mujer",
-      "title": "XXV CONCURSO DE POESÍA TEMA: “LA MUJER”",
-      "country": "España",
-      "deadline": "2026-12-28",
-      "category": "Poesía",
-      "prize": "250 euros",
-      "conditions": "sin restricciones",
-      "acceptsEmail": false
     },
     {
       "url": "https://www.escritores.org/recursos-para-escritores/42262-xli-premio-internacional-de-cuentos-max-aub-2027",
@@ -1044,6 +1024,16 @@
       "acceptsEmail": true
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42424-xxxiv-premio-nacional-de-poesia-hermandad-de-cofradias-de-semana-santa-de-penaranda-de-bracamonte",
+      "title": "XXXIV PREMIO NACIONAL DE POESÍA HERMANDAD DE COFRADÍAS DE SEMANA SANTA DE PEÑARANDA DE BRACAMONTE",
+      "country": "España",
+      "deadline": "2027-02-05",
+      "category": "Poesía",
+      "prize": "1.500 euros",
+      "conditions": "sin restricciones",
+      "acceptsEmail": false
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42387-v-premio-de-ecopoesia-puente-del-guadiana",
       "title": "V PREMIO DE ECOPOESÍA “PUENTE DEL GUADIANA”",
       "country": "España",
@@ -1404,6 +1394,16 @@
       "acceptsEmail": false
     },
     {
+      "url": "https://www.escritores.org/recursos-para-escritores/42427-iv-premio-diana-zaforteza-de-narrativa",
+      "title": "IV PREMIO DIANA ZAFORTEZA DE NARRATIVA",
+      "country": "España",
+      "deadline": "2027-03-01",
+      "category": "Narrativa",
+      "prize": "20.000 euros y publicación",
+      "conditions": "autores de entre 18 y 43 años cumplidos a fecha de 23 de octubre de 2027",
+      "acceptsEmail": true
+    },
+    {
       "url": "https://www.escritores.org/recursos-para-escritores/42260-vi-certamen-de-novela-corta-pueblo-de-bobadilla",
       "title": "VI CERTAMEN DE NOVELA CORTA “PUEBLO DE BOBADILLA”",
       "country": "España",
@@ -1731,6 +1731,16 @@
       "category": "Narrativa de viajes",
       "prize": "35.000 euros y publicación",
       "conditions": "relatos de viajes por España o el resto del mundo",
+      "acceptsEmail": true
+    },
+    {
+      "url": "https://www.escritores.org/recursos-para-escritores/42428-x-premio-nacional-de-novela-ateneo-mercantil-de-valencia-2027",
+      "title": "X PREMIO NACIONAL DE NOVELA “ATENEO MERCANTIL DE VALENCIA 2027”",
+      "country": "España",
+      "deadline": "2027-05-15",
+      "category": "Novela",
+      "prize": "10.000 € y publicación",
+      "conditions": "mayores de edad residentes en España",
       "acceptsEmail": true
     },
     {
