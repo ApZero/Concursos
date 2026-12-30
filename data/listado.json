@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T16:52:48.300Z",
+  "updatedAt": "2026-12-30T16:41:51.953Z",
   "sourceUrl": "https://www.escritores.org/concursos/concursos-1/concursos-literarios",
-  "count": 189,
+  "count": 188,
   "contests": [
     {
       "url": "https://www.escritores.org/recursos-para-escritores",
@@ -142,16 +142,6 @@
       "prize": "",
       "conditions": "",
       "acceptsEmail": true
-    },
-    {
-      "url": "https://www.escritores.org/recursos-para-escritores/42262-xli-premio-internacional-de-cuentos-max-aub-2027",
-      "title": "XLI PREMIO INTERNACIONAL DE CUENTOS MAX AUB 2027",
-      "country": "España",
-      "deadline": "2026-12-29",
-      "category": "Cuento",
-      "prize": "6.000 euros y edición",
-      "conditions": "sin restricciones",
-      "acceptsEmail": false
     },
     {
       "url": "https://www.escritores.org/recursos-para-escritores/41869-vii-premio-de-investigacion-historica",
